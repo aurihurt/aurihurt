@@ -1,6 +1,6 @@
 ## Hi, It's Auri 👋
 
-### Estudiante de Ingeniería en Sistemas Computacionales | Java Dev
+### Estudiante de Ingeniería en Sistemas Computacionales | Java & C++ | Aspiring Biomedical Electronics & Robotics Engineer
 
 
 <!--
