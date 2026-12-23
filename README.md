@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi, It's Auri 👋
+
+### Estudiante de Ingeniería en Sistemas Computacionales | Java Dev | Future Biomedical Electronics Engineer
+
 
 <!--
 **aurihurt/aurihurt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
